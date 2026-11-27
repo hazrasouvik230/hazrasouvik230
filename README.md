@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="github-banner.png" width="100%" alt="Souvik Hazra - Software Engineer, Full Stack Developer and AI Enthusiast" />
+</div>
+
 ## Hi there 👋
 
 <!--
